@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SM created in PBI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "80fbdf95-fce6-a1b5-4aae-aa67df0a07e4"
+  }
+}

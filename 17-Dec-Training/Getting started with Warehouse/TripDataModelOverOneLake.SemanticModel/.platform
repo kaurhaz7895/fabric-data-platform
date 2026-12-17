@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "TripDataModelOverOneLake"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "72b07d46-a8f4-b6e9-4609-01b9431a60ff"
+  }
+}

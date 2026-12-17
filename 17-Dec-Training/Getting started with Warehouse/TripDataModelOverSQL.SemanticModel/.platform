@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "TripDataModelOverSQL"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f5994da6-1de5-9eba-491f-280573a8ccb6"
+  }
+}

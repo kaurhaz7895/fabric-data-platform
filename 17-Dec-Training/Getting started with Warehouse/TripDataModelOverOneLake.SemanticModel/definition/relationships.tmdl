@@ -1,0 +1,24 @@
+relationship 07fec308-b03e-2600-5f4d-a8ca2610e94c
+	fromColumn: Trip.DateID
+	toColumn: Date.DateID
+
+relationship 54b4d402-fb33-2f8b-79e4-2e612941fa12
+	fromColumn: Trip.DropoffGeographyID
+	toColumn: Geography.GeographyID
+
+relationship 34a32268-1d66-b1a1-ca15-3cc088b401ca
+	fromColumn: Trip.HackneyLicenseID
+	toColumn: HackneyLicense.HackneyLicenseID
+
+relationship 48e530f8-5cc7-e25c-d7ee-ddfeba21c5e3
+	fromColumn: Trip.MedallionID
+	toColumn: Medallion.MedallionID
+
+relationship 969e0795-c7e6-1583-2bf5-fd3a19d93005
+	fromColumn: Trip.PickupTimeID
+	toColumn: Time.TimeID
+
+relationship dfc62f14-7cfc-c3ec-95c2-5a1d602619c2
+	fromColumn: Trip.DateID
+	toColumn: Weather.DateID
+

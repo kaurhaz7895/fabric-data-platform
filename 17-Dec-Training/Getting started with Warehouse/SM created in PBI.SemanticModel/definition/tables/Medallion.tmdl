@@ -1,0 +1,39 @@
+table Medallion
+	lineageTag: 741039fd-5041-4c1f-a88d-bee4c060f766
+	sourceLineageTag: [dbo].[Medallion]
+
+	column MedallionID
+		dataType: int64
+		formatString: 0
+		lineageTag: de972ef1-8333-43e6-a232-e204772a8fd3
+		sourceLineageTag: MedallionID
+		summarizeBy: none
+		sourceColumn: MedallionID
+
+		annotation SummarizationSetBy = Automatic
+
+	column MedallionBKey
+		dataType: string
+		lineageTag: b169022f-eeba-45ec-8153-9f135148071e
+		sourceLineageTag: MedallionBKey
+		summarizeBy: none
+		sourceColumn: MedallionBKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column MedallionCode
+		dataType: string
+		lineageTag: abf7926f-a982-4ee6-a6df-6b4e37fe6926
+		sourceLineageTag: MedallionCode
+		summarizeBy: none
+		sourceColumn: MedallionCode
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medallion = entity
+		mode: directLake
+		source
+			entityName: Medallion
+			schemaName: dbo
+			expressionSource: 'DirectLake - Day1-WH'
+

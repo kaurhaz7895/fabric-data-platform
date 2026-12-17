@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "totalTripDistance in 2024"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8458023e-354e-8305-438d-cf08a948d92e"
+  }
+}

@@ -1,0 +1,11 @@
+expression 'DirectLake - Day1-WH' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/d7e083c8-f1d7-4d38-b2ac-3e0a6dec9faf/1b663292-6732-42b2-aa9e-daff162965d0", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: e1d7ac37-01ae-4f29-b84a-756e802dd8a0
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[recovery].[Date-Clone]"}},"objectType":"Table"}]
+
